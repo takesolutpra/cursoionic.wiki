@@ -2,6 +2,9 @@ Bienvenido a al curso básico de IONIC
 
 En este curso encontrara una implementación completa de los componentes de una aplicación para usarla en su propio proyecto.
 
+Pagina principal de ionic: `https://ionicframework.com/`
+
+
 **Ionic Native**
 
 Ionic Native es una biblioteca de complementos e integraciones de Cordova que facilitan la adición de funciones nativas a cualquier aplicación de Ionic
